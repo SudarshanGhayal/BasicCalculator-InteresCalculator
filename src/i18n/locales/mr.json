@@ -1,0 +1,47 @@
+{
+  "app_title": "व्याज कॅल्क्युलेटर",
+  "language": "भाषा",
+  "calculators": {
+    "simple_interest": "साधा व्याज",
+    "compound_interest": "चक्रवाढ व्याज",
+    "reducing_balance": "घटती शिल्लक",
+    "fixed_deposit": "मुदत ठेव",
+    "basic_calculator": "मूलभूत कॅल्क्युलेटर"
+  },
+  "labels": {
+    "principal": "मूळ रक्कम",
+    "rate": "व्याज दर (%)",
+    "time": "कालावधी (वर्षे)",
+    "compounding_frequency": "चक्रवाढ वारंवारता",
+    "result": "परिणाम",
+    "interest_earned": "मिळालेला व्याज",
+    "total_amount": "एकूण रक्कम",
+    "monthly_emi": "मासिक हप्ता",
+    "calculate": "गणना करा",
+    "clear": "साफ करा",
+    "yearly_breakdown": "वार्षिक तपशील",
+    "year": "वर्ष",
+    "principal_amount": "मूळ रक्कम",
+    "interest_amount": "व्याज",
+    "total": "एकूण"
+  },
+  "placeholders": {
+    "enter_principal": "मूळ रक्कम प्रविष्ट करा",
+    "enter_rate": "व्याज दर प्रविष्ट करा",
+    "enter_time": "कालावधी प्रविष्ट करा"
+  },
+  "errors": {
+    "invalid_input": "कृपया वैध मूल्ये प्रविष्ट करा",
+    "principal_required": "मूळ रक्कम आवश्यक आहे",
+    "rate_required": "व्याज दर आवश्यक आहे",
+    "time_required": "कालावधी आवश्यक आहे",
+    "division_by_zero": "शून्याने भाग देणे परवानगी नाही"
+  },
+  "frequency": {
+    "annually": "वार्षिक",
+    "semi_annually": "अर्धवार्षिक",
+    "quarterly": "तिमाही",
+    "monthly": "मासिक",
+    "daily": "दैनिक"
+  }
+}

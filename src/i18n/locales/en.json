@@ -1,0 +1,47 @@
+{
+  "app_title": "Interest Calculator",
+  "language": "Language",
+  "calculators": {
+    "simple_interest": "Simple Interest",
+    "compound_interest": "Compound Interest", 
+    "reducing_balance": "Reducing Balance",
+    "fixed_deposit": "Fixed Deposit",
+    "basic_calculator": "Basic Calculator"
+  },
+  "labels": {
+    "principal": "Principal Amount",
+    "rate": "Interest Rate (%)",
+    "time": "Time Period (Years)",
+    "compounding_frequency": "Compounding Frequency",
+    "result": "Result",
+    "interest_earned": "Interest Earned",
+    "total_amount": "Total Amount",
+    "monthly_emi": "Monthly EMI",
+    "calculate": "Calculate",
+    "clear": "Clear",
+    "yearly_breakdown": "Yearly Breakdown",
+    "year": "Year",
+    "principal_amount": "Principal",
+    "interest_amount": "Interest",
+    "total": "Total"
+  },
+  "placeholders": {
+    "enter_principal": "Enter principal amount",
+    "enter_rate": "Enter interest rate",
+    "enter_time": "Enter time period"
+  },
+  "errors": {
+    "invalid_input": "Please enter valid values",
+    "principal_required": "Principal amount is required",
+    "rate_required": "Interest rate is required", 
+    "time_required": "Time period is required",
+    "division_by_zero": "Division by zero is not allowed"
+  },
+  "frequency": {
+    "annually": "Annually",
+    "semi_annually": "Semi-Annually", 
+    "quarterly": "Quarterly",
+    "monthly": "Monthly",
+    "daily": "Daily"
+  }
+}
